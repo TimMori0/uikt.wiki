@@ -7,5 +7,5 @@ Program bo čez pol leta zaživel in bo dostopen na strani od ministrstva za obr
 PRISPEVANJE
 Lahko se obrnete na enega od adminov amadejkrepek ali TMori0 in se podrobno pogovorite, kaj bi doprinesli k projektu.
 Če boste pomagali pri izdelavi boste:
--pomagali sloveniji, da se čimbolj digitalizira
--pridobili boste znanja iz različnih okolij, kot tudi sodelovali boste z slovenskim ministrstvom
+* pomagali sloveniji, da se čimbolj digitalizira
+* pridobili boste znanja iz različnih okolij, kot tudi sodelovali boste z slovenskim ministrstvom
